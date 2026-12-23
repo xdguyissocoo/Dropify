@@ -1,0 +1,12 @@
+<resources>
+    <style name="Theme.Dropify" parent="android:Theme.Material.NoActionBar">
+        <item name="android:colorPrimary">#6A0DAD</item>
+        <item name="android:colorPrimaryDark">#550B8A</item>
+        <item name="android:colorAccent">#3B82F6</item>
+        <item name="android:windowBackground">#0f0f23</item>
+        <item name="android:statusBarColor">#0f0f23</item>
+        <item name="android:navigationBarColor">#0f0f23</item>
+        <item name="android:textColorPrimary">#f8fafc</item>
+        <item name="android:textColorSecondary">#64748b</item>
+    </style>
+</resources>

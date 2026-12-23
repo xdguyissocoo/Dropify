@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Dropify Lite</string>
+    <string name="title_nearby_sharing">Nearby Sharing</string>
+    <string name="title_sharing_code">Sharing Code</string>
+    <string name="title_qr_sharing">QR Sharing</string>
+    <string name="btn_approve">Approve</string>
+    <string name="btn_reject">Reject</string>
+    <string name="btn_cancel">Cancel</string>

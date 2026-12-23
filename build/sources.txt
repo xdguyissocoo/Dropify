@@ -1,0 +1,9 @@
+build/src/com/dropify/app/MainActivity.java
+build/src/com/dropify/app/SettingsActivity.java
+build/src/com/dropify/app/ConnectedDevicesActivity.java
+build/src/com/dropify/app/PairActivity.java
+build/src/com/dropify/app/RemoteSessionActivity.java
+build/src/com/dropify/app/SecurityActivity.java
+build/src/com/dropify/app/DeviceInfoActivity.java
+build/src/com/dropify/app/FileTransferActivity.java
+build/gen/com/dropify/app/R.java

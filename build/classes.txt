@@ -1,0 +1,12 @@
+build/classes/com/dropify/app/MainActivity.class
+build/classes/com/dropify/app/SettingsActivity.class
+build/classes/com/dropify/app/ConnectedDevicesActivity.class
+build/classes/com/dropify/app/PairActivity.class
+build/classes/com/dropify/app/RemoteSessionActivity.class
+build/classes/com/dropify/app/SecurityActivity.class
+build/classes/com/dropify/app/DeviceInfoActivity.class
+build/classes/com/dropify/app/FileTransferActivity.class
+build/classes/com/dropify/app/R$color.class
+build/classes/com/dropify/app/R$string.class
+build/classes/com/dropify/app/R$style.class
+build/classes/com/dropify/app/R.class
